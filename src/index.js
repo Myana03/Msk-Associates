@@ -5,6 +5,7 @@ import { ParallaxProvider } from 'react-scroll-parallax';
 import './index.css';
 import App from './App';
 import NotFound from './Components/NotFound';
+import PrivacyPolicy from './Components/PrivacyPolicy';
 import reportWebVitals from './reportWebVitals';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
@@ -14,6 +15,7 @@ root.render(
       <ParallaxProvider>
         <Routes>
           <Route path="/" element={<App />} />
+          <Route path="/privacy" element={<PrivacyPolicy />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </ParallaxProvider>

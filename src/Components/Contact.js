@@ -106,12 +106,12 @@ export default function Contact() {
           {/* Contact details — minimal */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
             {[
-              { v: '+91 99890 90978' },
-              { v: 'designs@mskassociates.com' },
+              { v: '+91 99890 90978', href: 'tel:+919989090978' },
+              { v: 'designs@mskassociates.com', href: 'mailto:designs@mskassociates.com' },
               { v: 'Mon – Fri, 9 AM – 6 PM' },
             ].map(item => (
               <p key={item.v} style={{ fontSize: '0.82rem', color: 'var(--color-background)', fontFamily: 'var(--font-body)' }}>
-                {item.v}
+                {item.href ? <a href={item.href} className="hover:underline">{item.v}</a> : item.v}
               </p>
             ))}
           </div>

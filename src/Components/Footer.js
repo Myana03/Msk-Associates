@@ -68,11 +68,11 @@ const Footer = () => (
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-10" style={{ paddingTop: 'var(--space-md)', paddingBottom: 'var(--space-md)', borderBottom: '1px solid rgba(255,255,255,0.08)' }}>
         <div>
           <p style={{ fontSize: '0.6rem', color: 'rgba(255,255,255,0.22)', textTransform: 'uppercase', letterSpacing: '0.14em', fontFamily: 'var(--font-mono)', marginBottom: '6px' }}>Phone</p>
-          <p style={{ fontSize: 'var(--text-body)', color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-body)' }}>+91 99890 90978</p>
+          <p style={{ fontSize: 'var(--text-body)', color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-body)' }}><a href="tel:+919989090978" className="hover:underline">+91 99890 90978</a></p>
         </div>
         <div>
           <p style={{ fontSize: '0.6rem', color: 'rgba(255,255,255,0.22)', textTransform: 'uppercase', letterSpacing: '0.14em', fontFamily: 'var(--font-mono)', marginBottom: '6px' }}>Email</p>
-          <p style={{ fontSize: 'var(--text-body)', color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-body)' }}>designs@mskassociates.com</p>
+          <p style={{ fontSize: 'var(--text-body)', color: 'rgba(255,255,255,0.6)', fontFamily: 'var(--font-body)' }}><a href="mailto:designs@mskassociates.com" className="hover:underline">designs@mskassociates.com</a></p>
         </div>
         <div>
           <p style={{ fontSize: '0.6rem', color: 'rgba(255,255,255,0.22)', textTransform: 'uppercase', letterSpacing: '0.14em', fontFamily: 'var(--font-mono)', marginBottom: '6px' }}>Office</p>
