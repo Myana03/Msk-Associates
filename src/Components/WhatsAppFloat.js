@@ -30,7 +30,8 @@ const WhatsAppFloat = () => {
 
   return (
     <div
-      className={`fixed bottom-6 right-6 z-50 flex flex-col items-end gap-2 transition-all duration-500 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4 pointer-events-none'}`}
+      className={`fixed right-6 z-50 flex flex-col items-end gap-2 transition-all duration-500 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4 pointer-events-none'}`}
+      style={{ bottom: 'calc(1.5rem + var(--notice-height, 0px))' }}
     >
       {/* Tooltip — fades after initial pulse */}
       {pulse && (
