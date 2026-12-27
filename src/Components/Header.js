@@ -85,8 +85,8 @@ function Header({ onStartProject }) {
                 MSKASSOCIATES
               </span>
               <span style={{
-                fontFamily: 'var(--font-mono)', fontSize: '0.58rem', letterSpacing: '0.04em', lineHeight: 1, whiteSpace: 'nowrap', textAlign: 'center',
-                color: onDark ? 'rgba(255,255,255,0.45)' : 'var(--color-neutral-600)',
+                fontFamily: 'var(--font-body)', fontSize: '0.68rem', letterSpacing: '0.01em', lineHeight: 1, whiteSpace: 'nowrap', textAlign: 'center',
+                color: onDark ? 'rgba(255,255,255,0.8)' : 'var(--color-neutral-600)',
                 marginTop: '5px',
                 transition: 'color 0.5s ease',
               }}>
@@ -115,7 +115,7 @@ function Header({ onStartProject }) {
               >
                 <span style={{ display: 'flex', alignItems: 'baseline', gap: '5px' }}>
                   <span className="msk-tick" style={{
-                    fontFamily: 'var(--font-mono)', fontSize: '0.62rem',
+                    fontFamily: 'var(--font-body)', fontSize: '0.75rem',
                     color: onDark ? 'var(--color-accent-on-dark)' : 'var(--color-accent)',
                   }}>{link.grid}</span>
                   {link.label}
@@ -141,7 +141,7 @@ function Header({ onStartProject }) {
 
           {/* Mobile CTA + Hamburger */}
           <div className="md:hidden flex items-center gap-2">
-            <Button variant="primary" onClick={onStartProject} style={{ padding: '8px 14px', fontSize: '0.58rem' }}>
+            <Button variant="primary" onClick={onStartProject} style={{ padding: '8px 14px', fontSize: '0.8125rem' }}>
               Start a Project
             </Button>
             <button
@@ -199,7 +199,7 @@ function Header({ onStartProject }) {
                     fontFamily: 'var(--font-body)',
                   }}
                 >
-                  <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.62rem', color: 'var(--color-accent)' }}>{link.grid}</span>
+                  <span style={{ fontFamily: 'var(--font-body)', fontSize: '0.75rem', color: 'var(--color-accent)' }}>{link.grid}</span>
                   {link.label}
                 </motion.a>
               ))}

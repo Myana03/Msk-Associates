@@ -105,7 +105,7 @@ export default function Testimonials() {
                     fontSize: '0.88rem', fontFamily: 'var(--font-body)',
                   }}>{t.name}</p>
                   <p style={{
-                    color: 'var(--color-neutral-500)', fontSize: '0.72rem',
+                    color: 'var(--color-neutral-500)', fontSize: '0.8125rem',
                     marginTop: '3px', fontFamily: 'var(--font-body)',
                   }}>{t.detail}</p>
                 </div>

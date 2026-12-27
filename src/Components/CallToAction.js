@@ -35,7 +35,7 @@ const CallToAction = () => (
           style={{ marginBottom: '2rem' }}
         />
         <Button variant="primary" href="#contact">
-          Get in Touch →
+          Get in Touch
         </Button>
       </div>
 

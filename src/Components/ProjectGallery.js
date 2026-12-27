@@ -89,8 +89,8 @@ export default function ProjectGallery() {
         /* Filter tabs — light theme, matching the site's pill/button language */
         .pfilter {
           position: relative; border: 1px solid var(--color-border-strong); background: transparent;
-          color: var(--color-neutral-600); font-family: var(--font-mono); font-size: 0.72rem;
-          letter-spacing: 0.12em; text-transform: uppercase; padding: 0.6rem 1.2rem;
+          color: var(--color-neutral-600); font-family: var(--font-body); font-size: 0.875rem;
+          padding: 0.6rem 1.2rem;
           border-radius: var(--radius-full); cursor: pointer;
           transition: color var(--duration-fast) ease, border-color var(--duration-fast) ease;
         }
@@ -130,7 +130,7 @@ export default function ProjectGallery() {
         .pcard:hover .pcard__scrim { background: linear-gradient(180deg, rgba(20,23,19,0.12) 12%, rgba(20,23,19,0.55) 58%, rgba(20,23,19,0.92) 100%); }
         .pcard__cat {
           position: absolute; top: 16px; left: 18px; z-index: 2;
-          font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.18em; text-transform: uppercase;
+          font-family: var(--font-body); font-size: 0.8125rem;
           color: #fff; padding: 5px 10px; border-radius: var(--radius-full);
           background: rgba(20,23,19,0.4); border: 1px solid rgba(255,255,255,0.2);
           backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
@@ -138,10 +138,10 @@ export default function ProjectGallery() {
         .pcard__meta { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: clamp(1rem, 2vw, 1.6rem); }
         .pcard__title { font-family: var(--font-display); color: #fff; font-weight: 600; letter-spacing: -0.02em; line-height: 1.05; margin: 0; font-size: clamp(1.05rem, 1.6vw, 1.5rem); }
         .pcard--featured .pcard__title { font-size: clamp(1.4rem, 2.4vw, 2.2rem); }
-        .pcard__loc { color: rgba(255,255,255,0.72); font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.04em; margin-top: 6px; }
+        .pcard__loc { color: rgba(255,255,255,0.9); font-family: var(--font-body); font-size: 0.8125rem; margin-top: 6px; }
         .pcard__view {
           display: inline-flex; align-items: center; gap: 6px; margin-top: 12px;
-          color: #fff; font-family: var(--font-body); font-weight: 600; font-size: 0.78rem;
+          color: #fff; font-family: var(--font-body); font-weight: 600; font-size: 0.8125rem;
           opacity: 0; transform: translateY(8px);
           transition: opacity var(--duration-base) ease, transform var(--duration-base) var(--ease-premium);
         }
@@ -159,7 +159,7 @@ export default function ProjectGallery() {
         .pcard--soon .pcard__loc { color: var(--color-neutral-500); }
         .pcard__soonbadge {
           display: inline-flex; align-items: center; gap: 7px; align-self: flex-start;
-          font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.18em; text-transform: uppercase;
+          font-family: var(--font-body); font-size: 0.8125rem;
           color: var(--color-accent); padding: 5px 11px; border-radius: var(--radius-full);
           border: 1px solid rgba(179,58,46,0.35); background: rgba(179,58,46,0.08);
         }
@@ -177,8 +177,8 @@ export default function ProjectGallery() {
           display: inline-flex; align-items: center; gap: 8px;
           height: 46px; padding: 0 16px 0 13px; border-radius: var(--radius-full);
           background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.3);
-          color: #fff; cursor: pointer; font-family: var(--font-mono); font-size: 0.64rem;
-          letter-spacing: 0.16em; text-transform: uppercase;
+          color: #fff; cursor: pointer; font-family: var(--font-body); font-size: 0.8125rem;
+         
           backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
           transition: background var(--duration-fast) ease, transform var(--duration-fast) ease, border-color var(--duration-fast) ease;
         }
@@ -192,7 +192,7 @@ export default function ProjectGallery() {
         @media (max-width: 600px) {
           .pgrid { grid-template-columns: 1fr; grid-auto-rows: 240px; gap: 14px; }
           .pcard--featured, .pcard--regular { grid-column: span 1 !important; grid-row: span 1 !important; }
-          .pfilter { padding: 0.5rem 0.95rem; font-size: 0.66rem; letter-spacing: 0.1em; }
+          .pfilter { padding: 0.5rem 0.95rem; font-size: 0.8125rem; }
           .pcard__title { font-size: 1.25rem !important; }
           .lb-close { top: 1rem; right: 1rem; height: 42px; }
         }
@@ -205,7 +205,6 @@ export default function ProjectGallery() {
       <div className="max-w-7xl mx-auto w-full px-6 lg:px-14" style={{ paddingTop: 'var(--space-2xl)', paddingBottom: 'var(--space-2xl)' }}>
         {/* Intro — shared SectionHeading, identical to the rest of the site */}
         <SectionHeading
-          eyebrow="Our Work"
           title="Projects"
           description="Residential and commercial builds across Telangana — each one designed, stamped, and site-supervised by MSK, from the first calculation to the finished structure."
           style={{ marginBottom: 'var(--space-lg)' }}
@@ -297,7 +296,7 @@ export default function ProjectGallery() {
           >
             <div style={{ position: 'absolute', top: '1.6rem', left: '1.8rem', right: '9.5rem', zIndex: 5 }}>
               <p style={{ color: '#fff', fontFamily: 'var(--font-display)', fontWeight: 600, fontSize: '1rem', letterSpacing: '-0.01em' }}>{current.title}</p>
-              <p style={{ color: 'rgba(255,255,255,0.5)', fontFamily: 'var(--font-mono)', fontSize: '0.68rem', letterSpacing: '0.1em', marginTop: '3px' }}>
+              <p style={{ color: 'rgba(255,255,255,0.8)', fontFamily: 'var(--font-body)', fontSize: '0.8125rem', marginTop: '3px' }}>
                 {catLabel(current.category)} · {current.location} · {String(box.imageIndex + 1).padStart(2, '0')} / {current.gallery.length}
               </p>
             </div>

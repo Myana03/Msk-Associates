@@ -74,7 +74,6 @@ export default function WhatWeDo() {
       <div className="max-w-7xl mx-auto px-6 lg:px-14" style={{ paddingTop: 'var(--space-xl)', paddingBottom: 'var(--space-xl)' }}>
 
         <SectionHeading
-          eyebrow="What We Do"
           title={'Four disciplines.\nOne team.'}
           style={{ marginBottom: 'var(--space-lg)' }}
         />
@@ -106,9 +105,9 @@ export default function WhatWeDo() {
                 >
                   <div style={{ display: 'flex', alignItems: 'center', gap: 'clamp(1rem, 3vw, 2.5rem)' }}>
                     <span style={{
-                      fontSize: '0.55rem', fontWeight: 500,
+                      fontSize: '0.8125rem', fontWeight: 500,
                       color: isOpen ? 'var(--color-accent)' : 'var(--color-neutral-600)',
-                      fontFamily: 'var(--font-mono)', letterSpacing: '0.18em',
+                      fontFamily: 'var(--font-body)',
                       transition: 'color 0.3s ease', flexShrink: 0,
                     }}>{s.num}</span>
 

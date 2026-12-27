@@ -52,9 +52,8 @@ function StatItem({ stat, started, index }) {
         </span>
       </div>
       <p style={{
-        marginTop: '0.6rem', textTransform: 'uppercase',
-        letterSpacing: '0.14em', fontSize: 'var(--text-caption)',
-        color: 'var(--color-neutral-500)', fontFamily: 'var(--font-mono)', fontWeight: 500,
+        marginTop: '0.6rem', fontSize: 'var(--text-small)',
+        color: 'var(--color-neutral-500)', fontFamily: 'var(--font-body)', fontWeight: 500,
       }}>
         {stat.label}
       </p>

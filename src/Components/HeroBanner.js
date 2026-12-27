@@ -157,14 +157,12 @@ export default function HeroBanner({ onStartProject }) {
           transition={{ duration: 0.7, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
           style={{
             display: 'flex', alignItems: 'center', gap: '0.9rem', flexWrap: 'wrap',
-            fontSize: '0.68rem', color: 'rgba(255,255,255,0.5)',
-            letterSpacing: '0.06em',
-            fontFamily: "'IBM Plex Mono', monospace", fontWeight: 500,
+            fontSize: '0.875rem', color: 'rgba(255,255,255,0.85)',
+            fontFamily: 'Inter, sans-serif', fontWeight: 500,
             marginBottom: '1.8rem',
           }}
         >
-          <span style={{ display: 'inline-block', width: '26px', height: '1.5px', backgroundColor: '#B33A2E', flexShrink: 0 }} />
-          STRUCTURAL ENGINEERS — WARANGAL, TELANGANA
+          Structural engineers in Warangal, Telangana
         </motion.p>
 
         {/* Headline — one semantic <h1>, two animated lines.
@@ -221,7 +219,7 @@ export default function HeroBanner({ onStartProject }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.75, ease: [0.16, 1, 0.3, 1] }}
           style={{
-            color: 'rgba(255,255,255,0.5)', fontSize: '0.9rem',
+            color: 'rgba(255,255,255,0.85)', fontSize: '0.9rem',
             fontFamily: 'Inter, sans-serif', lineHeight: 1.75,
             maxWidth: '440px', marginBottom: '2.8rem',
           }}
@@ -238,11 +236,10 @@ export default function HeroBanner({ onStartProject }) {
         >
           <a href="#services" className="hero-link"
             style={{
-              color: 'rgba(255,255,255,0.55)', fontSize: '0.72rem',
+              color: 'rgba(255,255,255,0.85)', fontSize: '0.875rem',
               fontFamily: 'Inter, sans-serif', fontWeight: 600,
-              letterSpacing: '0.08em', textDecoration: 'none',
+              textDecoration: 'none',
               display: 'flex', alignItems: 'center', gap: '0.8rem',
-              textTransform: 'uppercase',
             }}
           >
             What We Do
@@ -291,32 +288,6 @@ export default function HeroBanner({ onStartProject }) {
             </div>
           </button>
         ))}
-      </div>
-
-      {/* ── Scroll indicator — bottom center ── */}
-      <div style={{
-        position: 'absolute',
-        bottom: 'clamp(1.8rem, 3vh, 2.5rem)',
-        left: '50%', transform: 'translateX(-50%)',
-        zIndex: 3,
-        display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.5rem',
-      }}>
-        <div style={{
-          width: '1px', height: '42px',
-          backgroundColor: 'rgba(255,255,255,0.1)',
-          position: 'relative', overflow: 'hidden',
-        }}>
-          <div style={{
-            position: 'absolute', width: '100%', height: '45%',
-            backgroundColor: 'rgba(255,255,255,0.45)',
-            animation: 'scrollLine 1.7s ease-in-out infinite',
-          }} />
-        </div>
-        <span style={{
-          fontSize: '0.4rem', color: 'rgba(255,255,255,0.2)',
-          fontFamily: 'Inter, sans-serif', letterSpacing: '0.2em',
-          textTransform: 'uppercase',
-        }}>Scroll</span>
       </div>
 
     </div>

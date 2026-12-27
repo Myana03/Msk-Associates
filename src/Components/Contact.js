@@ -11,9 +11,9 @@ const EMAILJS_PUBLIC_KEY  = process.env.REACT_APP_EMAILJS_PUBLIC_KEY;
 
 const labelStyle = {
   display: 'block', marginBottom: '6px',
-  fontSize: '0.6rem', fontWeight: 500,
-  color: 'var(--color-neutral-600)', textTransform: 'uppercase',
-  letterSpacing: '0.13em', fontFamily: 'var(--font-body)',
+  fontSize: '0.8125rem', fontWeight: 500,
+  color: 'var(--color-neutral-600)',
+  fontFamily: 'var(--font-body)',
 };
 
 export default function Contact() {
@@ -86,19 +86,16 @@ export default function Contact() {
       {/* ── Left panel — dark ─────────────────────────────── */}
       <div className="contact-left" style={{ backgroundColor: 'var(--color-primary)', padding: 'clamp(3rem, 6vw, 5rem)', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
         <div>
-          <p style={{ fontSize: '0.58rem', fontWeight: 500, color: 'var(--color-accent-on-dark)', textTransform: 'uppercase', letterSpacing: '0.18em', fontFamily: 'var(--font-mono)', marginBottom: '2rem' }}>
-            Based in Warangal, Telangana
-          </p>
           <h2 style={{ fontSize: 'var(--text-hero)', fontWeight: 500, color: '#fff', lineHeight: 'var(--leading-tight)', fontFamily: 'var(--font-display)', marginBottom: '2rem', letterSpacing: '-0.01em' }}>
             Let's talk<br />about your<br />project.
           </h2>
-          <p style={{ color: 'rgba(255,255,255,0.55)', fontSize: '0.88rem', lineHeight: 'var(--leading-relaxed)', fontFamily: 'var(--font-body)', marginBottom: '3.5rem', maxWidth: '300px' }}>
+          <p style={{ color: 'rgba(255,255,255,0.8)', fontSize: '0.88rem', lineHeight: 'var(--leading-relaxed)', fontFamily: 'var(--font-body)', marginBottom: '3.5rem', maxWidth: '300px' }}>
             Tell us what you're building. We respond within one business day — usually the same afternoon.
           </p>
 
           {/* Trust line */}
           <div style={{ borderTop: '1px solid rgba(255,255,255,0.08)', paddingTop: '1.75rem', marginBottom: '2.5rem' }}>
-            <p style={{ fontSize: '0.78rem', color: 'rgba(255,255,255,0.55)', fontFamily: 'var(--font-body)', lineHeight: 1.7 }}>
+            <p style={{ fontSize: '0.875rem', color: 'rgba(255,255,255,0.8)', fontFamily: 'var(--font-body)', lineHeight: 1.7 }}>
               Hundreds of projects delivered across Telangana.<br />Every drawing stamped. Every site supervised.
             </p>
           </div>
@@ -118,7 +115,7 @@ export default function Contact() {
         </div>
 
         {/* Bottom address — small, understated */}
-        <p style={{ fontSize: '0.68rem', color: 'rgba(255,255,255,0.28)', fontFamily: 'var(--font-body)', lineHeight: 1.6, marginTop: '3rem' }}>
+        <p style={{ fontSize: '0.875rem', color: 'rgba(255,255,255,0.75)', fontFamily: 'var(--font-body)', lineHeight: 1.6, marginTop: '3rem' }}>
           Pranay Marg, Waddepally,<br />Hanamakonda, Telangana 506370
         </p>
       </div>
@@ -196,7 +193,7 @@ export default function Contact() {
             }}>
               <FaWhatsapp size={20} /> WhatsApp
             </button>
-            {whatsappHint && <p style={{ fontSize: '0.7rem', color: 'var(--color-warning)', marginBottom: '8px', fontFamily: 'var(--font-body)' }}>{whatsappHint}</p>}
+            {whatsappHint && <p style={{ fontSize: '0.8125rem', color: 'var(--color-warning)', marginBottom: '8px', fontFamily: 'var(--font-body)' }}>{whatsappHint}</p>}
 
             {/* Secondary — text-style email link */}
             <Button
@@ -208,7 +205,7 @@ export default function Contact() {
               <HiOutlineMail size={14} />
               {emailStatus === 'sending' ? 'Sending…' : 'or send by email'}
             </Button>
-            {emailHint && <p style={{ fontSize: '0.7rem', color: 'var(--color-warning)', marginTop: '4px', fontFamily: 'var(--font-body)' }}>{emailHint}</p>}
+            {emailHint && <p style={{ fontSize: '0.8125rem', color: 'var(--color-warning)', marginTop: '4px', fontFamily: 'var(--font-body)' }}>{emailHint}</p>}
           </div>
         </form>
       </div>
@@ -233,7 +230,7 @@ export default function Contact() {
         boxShadow: 'var(--shadow-lg)',
         maxWidth: '300px',
       }}>
-        <p style={{ fontSize: '0.58rem', fontWeight: 500, color: 'var(--color-accent)', textTransform: 'uppercase', letterSpacing: '0.15em', fontFamily: 'var(--font-mono)', marginBottom: '0.6rem' }}>
+        <p style={{ fontSize: '0.8125rem', fontWeight: 500, color: 'var(--color-accent)', fontFamily: 'var(--font-body)', marginBottom: '0.6rem' }}>
           Our Office
         </p>
         <p style={{ fontSize: '0.88rem', color: 'var(--color-neutral-600)', fontFamily: 'var(--font-body)', lineHeight: 'var(--leading-relaxed)', marginBottom: '1.25rem' }}>
@@ -251,7 +248,7 @@ export default function Contact() {
             letterSpacing: '0.02em',
           }}
         >
-          Get Directions →
+          Get Directions
         </a>
       </div>
     </div>

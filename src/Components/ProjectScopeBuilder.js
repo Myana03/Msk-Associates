@@ -110,7 +110,7 @@ function ProgressBar({ step }) {
           <div key={i} style={{ flex: 1, height: '3px', backgroundColor: i < current ? '#B33A2E' : '#e5e7eb', marginRight: i < 2 ? '3px' : 0, borderRadius: '2px', transition: 'background-color 0.3s' }} />
         ))}
       </div>
-      <p style={{ fontSize: '0.65rem', color: '#9ca3af', fontFamily: 'Inter', textTransform: 'uppercase', letterSpacing: '0.1em' }}>
+      <p style={{ fontSize: '0.8125rem', color: '#6b7280', fontFamily: 'Inter' }}>
         {step === 'result' ? 'Your project plan' : `Step ${step} of 3 — ${steps[step - 1]}`}
       </p>
     </div>
@@ -136,8 +136,8 @@ export default function ProjectScopeBuilder({ showHeading = true, onComplete }) 
   const result = step === 'result' ? buildResult(type, contractor, timeline) : null;
 
   const labelStyle = {
-    fontSize: '0.62rem', fontWeight: 500, color: '#374151',
-    textTransform: 'uppercase', letterSpacing: '0.12em', fontFamily: 'Inter',
+    fontSize: '0.8125rem', fontWeight: 500, color: '#374151',
+    fontFamily: 'Inter',
     marginBottom: '0.75rem', display: 'block',
   };
 
@@ -147,7 +147,7 @@ export default function ProjectScopeBuilder({ showHeading = true, onComplete }) 
       {/* Section heading — hidden when used inside modal */}
       {showHeading && (
         <div className="mb-12" data-aos="fade-up">
-          <p style={{ fontSize: '0.7rem', color: '#B33A2E', letterSpacing: '0.15em', textTransform: 'uppercase', fontWeight: 500, fontFamily: 'Inter', marginBottom: '0.75rem' }}>
+          <p style={{ fontSize: '0.8125rem', color: '#B33A2E', fontWeight: 500, fontFamily: 'Inter', marginBottom: '0.75rem' }}>
             Project Planner
           </p>
           <h2 style={{ fontSize: 'clamp(2rem, 4vw, 3rem)', color: '#20241F', lineHeight: 1.1, fontFamily: 'Space Grotesk, sans-serif', fontWeight: 500, marginBottom: '0.75rem' }}>
@@ -178,7 +178,7 @@ export default function ProjectScopeBuilder({ showHeading = true, onComplete }) 
             <p style={{ fontSize: '1.1rem', fontWeight: 500, color: '#20241F', fontFamily: 'Inter', marginBottom: '1.5rem' }}>
               What are you planning to build?
             </p>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '12px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 170px), 1fr))', gap: '12px' }}>
               {PROJECT_TYPES.map(pt => (
                 <button
                   key={pt.id}
@@ -190,13 +190,13 @@ export default function ProjectScopeBuilder({ showHeading = true, onComplete }) 
                     backgroundColor: type === pt.id ? 'rgba(179,58,46,0.05)' : '#fafafa',
                   }}
                 >
-                  <span style={{ display: 'block', fontSize: '0.6rem', fontWeight: 500, color: type === pt.id ? '#B33A2E' : '#d1d5db', letterSpacing: '0.12em', marginBottom: '8px', fontFamily: 'Inter' }}>
+                  <span style={{ display: 'block', fontSize: '0.8125rem', fontWeight: 500, color: type === pt.id ? '#B33A2E' : '#6b7280', marginBottom: '8px', fontFamily: 'Inter' }}>
                     {pt.num}
                   </span>
                   <span style={{ display: 'block', fontSize: '0.92rem', fontWeight: 500, color: type === pt.id ? '#B33A2E' : '#20241F', marginBottom: '4px' }}>
                     {pt.label}
                   </span>
-                  <span style={{ display: 'block', fontSize: '0.72rem', color: '#9ca3af' }}>
+                  <span style={{ display: 'block', fontSize: '0.8125rem', color: '#6b7280' }}>
                     {pt.sub}
                   </span>
                 </button>
@@ -227,8 +227,8 @@ export default function ProjectScopeBuilder({ showHeading = true, onComplete }) 
               <input type="range" className="msk-slider" min="15" max="120" step="5"
                 value={plotW} onChange={e => setPlotW(Number(e.target.value))} />
               <div style={{ display: 'flex', justifyContent: 'space-between', marginTop: '5px' }}>
-                <span style={{ fontSize: '0.65rem', color: '#9ca3af', fontFamily: 'Inter' }}>15 ft</span>
-                <span style={{ fontSize: '0.65rem', color: '#9ca3af', fontFamily: 'Inter' }}>120 ft</span>
+                <span style={{ fontSize: '0.8125rem', color: '#6b7280', fontFamily: 'Inter' }}>15 ft</span>
+                <span style={{ fontSize: '0.8125rem', color: '#6b7280', fontFamily: 'Inter' }}>120 ft</span>
               </div>
             </div>
 
@@ -241,15 +241,15 @@ export default function ProjectScopeBuilder({ showHeading = true, onComplete }) 
               <input type="range" className="msk-slider" min="20" max="200" step="5"
                 value={plotD} onChange={e => setPlotD(Number(e.target.value))} />
               <div style={{ display: 'flex', justifyContent: 'space-between', marginTop: '5px' }}>
-                <span style={{ fontSize: '0.65rem', color: '#9ca3af', fontFamily: 'Inter' }}>20 ft</span>
-                <span style={{ fontSize: '0.65rem', color: '#9ca3af', fontFamily: 'Inter' }}>200 ft</span>
+                <span style={{ fontSize: '0.8125rem', color: '#6b7280', fontFamily: 'Inter' }}>20 ft</span>
+                <span style={{ fontSize: '0.8125rem', color: '#6b7280', fontFamily: 'Inter' }}>200 ft</span>
               </div>
             </div>
 
             {/* Live area badge */}
             <div style={{ backgroundColor: 'rgba(179,58,46,0.06)', border: '1px solid rgba(179,58,46,0.18)', borderRadius: '4px', padding: '8px 14px', marginBottom: '1.75rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
               <span style={{ fontSize: '0.82rem', fontWeight: 500, color: '#20241F', fontFamily: 'Inter' }}>{plotW} × {plotD} ft</span>
-              <span style={{ fontSize: '0.8rem', color: '#B33A2E', fontFamily: 'Inter', fontWeight: 600 }}>≈ {sqYd} sq yd</span>
+              <span style={{ fontSize: '0.8125rem', color: '#B33A2E', fontFamily: 'Inter', fontWeight: 600 }}>≈ {sqYd} sq yd</span>
             </div>
 
             {/* Floors — advisory callout */}
@@ -260,7 +260,7 @@ export default function ProjectScopeBuilder({ showHeading = true, onComplete }) 
               borderRadius: '6px',
               padding: '1rem 1.2rem',
             }}>
-              <p style={{ fontSize: '0.78rem', fontWeight: 500, color: '#B33A2E', fontFamily: 'Inter', marginBottom: '4px', textTransform: 'uppercase', letterSpacing: '0.08em' }}>
+              <p style={{ fontSize: '0.8125rem', fontWeight: 500, color: '#B33A2E', fontFamily: 'Inter', marginBottom: '4px' }}>
                 How many floors?
               </p>
               <p style={{ fontSize: '0.88rem', color: '#4b5563', fontFamily: 'Inter', lineHeight: 1.65, margin: 0 }}>
@@ -305,7 +305,7 @@ export default function ProjectScopeBuilder({ showHeading = true, onComplete }) 
             <p style={{ fontSize: '1.05rem', fontWeight: 500, color: '#20241F', fontFamily: 'Inter', marginBottom: '0.4rem' }}>
               For your {TYPE_LABEL[type]}, here's what you need:
             </p>
-            <p style={{ fontSize: '0.8rem', color: '#9ca3af', fontFamily: 'Inter', marginBottom: '1.75rem' }}>
+            <p style={{ fontSize: '0.8125rem', color: '#6b7280', fontFamily: 'Inter', marginBottom: '1.75rem' }}>
               {plotW} × {plotD} ft &nbsp;·&nbsp; {sqYd} sq yd &nbsp;·&nbsp; Warangal district
             </p>
 
@@ -318,7 +318,7 @@ export default function ProjectScopeBuilder({ showHeading = true, onComplete }) 
                   </div>
                   <div>
                     <p style={{ fontWeight: 500, color: '#20241F', fontSize: '0.88rem', fontFamily: 'Inter', marginBottom: '2px' }}>{item.text}</p>
-                    <p style={{ color: '#6b7280', fontSize: '0.78rem', fontFamily: 'Inter', lineHeight: 1.6 }}>{item.note}</p>
+                    <p style={{ color: '#6b7280', fontSize: '0.8125rem', fontFamily: 'Inter', lineHeight: 1.6 }}>{item.note}</p>
                   </div>
                 </div>
               ))}
@@ -327,7 +327,7 @@ export default function ProjectScopeBuilder({ showHeading = true, onComplete }) 
             {/* Contractor soft note */}
             {result.contractorNote && (
               <div style={{ backgroundColor: 'rgba(179,58,46,0.05)', border: '1px solid rgba(179,58,46,0.15)', borderRadius: '4px', padding: '10px 14px', marginBottom: '1.5rem' }}>
-                <p style={{ fontSize: '0.78rem', color: '#B33A2E', fontFamily: 'Inter', lineHeight: 1.6 }}>
+                <p style={{ fontSize: '0.8125rem', color: '#B33A2E', fontFamily: 'Inter', lineHeight: 1.6 }}>
                   {result.contractorNote}
                 </p>
               </div>
@@ -336,20 +336,20 @@ export default function ProjectScopeBuilder({ showHeading = true, onComplete }) 
             {/* Timeline card */}
             <div style={{ backgroundColor: '#f9fafb', borderRadius: '4px', padding: '1rem 1.25rem', marginBottom: '1.5rem', borderLeft: '3px solid #B33A2E', display: 'flex', gap: '1.5rem', flexWrap: 'wrap', alignItems: 'center' }}>
               <div>
-                <p style={{ fontSize: '0.6rem', fontWeight: 500, color: '#9ca3af', fontFamily: 'Inter', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: '3px' }}>
+                <p style={{ fontSize: '0.8125rem', fontWeight: 500, color: '#6b7280', fontFamily: 'Inter', marginBottom: '3px' }}>
                   Drawings ready in
                 </p>
                 <p style={{ fontSize: '1.3rem', fontWeight: 500, color: '#20241F', fontFamily: 'Inter', lineHeight: 1 }}>
                   {result.drawingTime}
                 </p>
               </div>
-              <p style={{ fontSize: '0.8rem', color: '#6b7280', fontFamily: 'Inter', lineHeight: 1.6, flex: 1, minWidth: '180px' }}>
+              <p style={{ fontSize: '0.8125rem', color: '#6b7280', fontFamily: 'Inter', lineHeight: 1.6, flex: 1, minWidth: '180px' }}>
                 {result.startNote}
               </p>
             </div>
 
             {/* Trust line */}
-            <p style={{ fontSize: '0.8rem', color: '#9ca3af', fontFamily: 'Inter', marginBottom: '1.5rem', lineHeight: 1.7 }}>
+            <p style={{ fontSize: '0.8125rem', color: '#6b7280', fontFamily: 'Inter', marginBottom: '1.5rem', lineHeight: 1.7 }}>
               MSK has completed hundreds of projects across Telangana. Every drawing stamped, every site supervised.
             </p>
 
@@ -401,7 +401,7 @@ export default function ProjectScopeBuilder({ showHeading = true, onComplete }) 
 
                   <button
                     onClick={() => { setStep(1); setType(null); setContractor(null); setTimeline(null); }}
-                    style={{ fontSize: '0.75rem', color: '#9ca3af', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'Inter', padding: '12px 0 0', display: 'block', margin: '0 auto' }}
+                    style={{ fontSize: '0.8125rem', color: '#6b7280', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'Inter', padding: '12px 0 0', display: 'block', margin: '0 auto' }}
                   >
                     ← Start over
                   </button>
@@ -417,7 +417,7 @@ export default function ProjectScopeBuilder({ showHeading = true, onComplete }) 
             {step > 1 ? (
               <button
                 onClick={() => setStep(s => s - 1)}
-                style={{ fontSize: '0.82rem', color: '#9ca3af', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'Inter', padding: 0 }}
+                style={{ fontSize: '0.82rem', color: '#6b7280', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'Inter', padding: 0 }}
               >
                 ← Back
               </button>
@@ -432,10 +432,10 @@ export default function ProjectScopeBuilder({ showHeading = true, onComplete }) 
                 cursor: canNext ? 'pointer' : 'not-allowed',
                 border: 'none', transition: 'all 0.15s',
                 backgroundColor: canNext ? '#B33A2E' : '#e5e7eb',
-                color: canNext ? '#fff' : '#9ca3af',
+                color: canNext ? '#fff' : '#6b7280',
               }}
             >
-              {step === 3 ? 'See my project plan' : 'Next →'}
+              {step === 3 ? 'See my project plan' : 'Next'}
             </button>
           </div>
         )}

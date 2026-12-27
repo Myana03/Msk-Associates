@@ -25,7 +25,7 @@ const AboutUs = () => (
     `}</style>
     <div className="max-w-7xl mx-auto px-6 lg:px-14" style={{ paddingTop: 'var(--space-xl)', paddingBottom: 'var(--space-xl)' }}>
 
-      <SectionHeading eyebrow="About MSK Associates" style={{ marginBottom: 'var(--space-lg)' }} />
+      <SectionHeading style={{ marginBottom: 'var(--space-lg)' }} />
 
       <div className="grid lg:grid-cols-2 gap-16 lg:gap-28 items-center" style={{ marginBottom: 'var(--space-lg)' }}>
         <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.3 }} variants={fadeLeft}>
@@ -93,7 +93,7 @@ const AboutUs = () => (
               <div style={{ width: '28px', height: '2px', backgroundColor: 'var(--color-accent)', flexShrink: 0 }} />
               <div>
                 <p style={{ fontWeight: 500, color: 'var(--color-primary)', fontSize: '0.9rem', fontFamily: 'var(--font-body)' }}>Er. Myana Sai Krishna</p>
-                <p style={{ color: 'var(--color-neutral-500)', fontSize: '0.75rem', marginTop: '3px', fontFamily: 'var(--font-body)' }}>ME (Structures), AMIE · Founder, MSK Associates</p>
+                <p style={{ color: 'var(--color-neutral-500)', fontSize: '0.8125rem', marginTop: '3px', fontFamily: 'var(--font-body)' }}>ME (Structures), AMIE · Founder, MSK Associates</p>
               </div>
             </div>
           </div>

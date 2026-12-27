@@ -85,7 +85,7 @@ function WizardModal({ onClose, onOpen }) {
             position: 'sticky', top: 0, backgroundColor: 'var(--color-surface)', zIndex: 1,
           }}>
             <div>
-              <p style={{ fontSize: '0.6rem', color: 'var(--color-accent)', fontFamily: 'var(--font-mono)', fontWeight: 500, textTransform: 'uppercase', letterSpacing: '0.14em', marginBottom: '3px' }}>
+              <p style={{ fontSize: '0.8125rem', color: 'var(--color-accent)', fontFamily: 'var(--font-body)', fontWeight: 500, marginBottom: '3px' }}>
                 Project Planner
               </p>
               <p style={{ fontSize: '1.05rem', fontWeight: 500, color: 'var(--color-primary)', fontFamily: 'var(--font-body)', lineHeight: 1.2 }}>

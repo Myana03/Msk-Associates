@@ -31,9 +31,9 @@ const MarqueeStrip = () => (
           {items.map((item, i) => (
             <span key={i} style={{ display: 'flex', alignItems: 'center' }}>
               <span style={{
-                fontSize: '0.63rem', fontWeight: 600,
+                fontSize: '0.8125rem', fontWeight: 600,
                 color: '#565D53',
-                textTransform: 'uppercase', letterSpacing: '0.18em',
+               
                 fontFamily: 'Inter, sans-serif',
                 padding: '0 2rem', whiteSpace: 'nowrap',
               }}>
